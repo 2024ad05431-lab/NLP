@@ -1,0 +1,44 @@
+# Basic Libraries
+import pandas as pd
+import numpy as np
+import re
+import matplotlib.pyplot as plt
+from collections import Counter
+from datasets import load_dataset   # For loading HuggingFace datasets
+
+# NLP Libraries
+import nltk
+from nltk.stem import WordNetLemmatizer
+#from nltk.tokenize import word_tokenize
+from nltk.tokenize import TweetTokenizer
+from nltk.tag.hmm import HiddenMarkovModelTrainer
+from nltk.corpus import treebank
+
+import spacy
+from wordcloud import WordCloud, STOPWORDS
+
+from sklearn.feature_extraction.text import TfidfVectorizer
+
+import warnings
+warnings.filterwarnings("ignore")
+
+# Download Required NLTK Resources
+# WordNet for lemmatization
+nltk.download('wordnet')
+nltk.download('omw-1.4')
+
+# POS Tagging
+nltk.download('averaged_perceptron_tagger')
+
+# Punkt tokenizer
+nltk.download('punkt')
+
+# Brown corpus for HMM POS tagging
+nltk.download('brown')
+
+# Treebank corpus
+nltk.download('treebank')
+nltk.download('universal_tagset')
+
+nltk.download("punkt_tab")
+nltk.download("averaged_perceptron_tagger_eng")
